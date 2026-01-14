@@ -1,0 +1,940 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #fff;
+  color: #111;
+}
+
+/* Top Bar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #111;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 50px;
+  height: auto;
+}
+
+.logo span {
+  color: white;
+  font-weight: 800;
+  font-size: 20px;
+}
+
+/* Navbar */
+.navbar a {
+  text-decoration: none;
+  font-weight: 600;
+  color: white;
+  margin-left: 20px;
+}
+
+.navbar a:hover {
+  color: #f08103;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  background-image: url('picture.assets/herogym.jpg');
+  background-size: cover;
+  background-position: center;
+  height:1000px;
+  display: flex;
+  align-items: center;
+  justify-content:flex-start;
+  text-align:flex-start;
+  color: white;
+  
+ 
+}
+
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: #f08103;
+}
+
+.hero p {
+  font-size: 25px;
+  margin-bottom: 10px;
+  max-width: 600px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.hero-btn {
+  background: #f08103;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* About Section */
+.about {
+  padding: 80px 30px;
+  background: #fffefd;
+}
+
+.about h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.about-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.about-text {
+  flex: 1;
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.about-text .english {
+  font-weight: 800;
+  color: #f08103;
+}
+
+.about-image {
+  flex: 1;
+  text-align: center;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 330px;
+  border-radius: 12px;
+}
+
+/* Services Section */
+.services {
+  padding: 80px 30px;
+  background: #f5f5f5;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.service-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+.service-card img {
+  width: 100%;
+  height: auto;          /* 🔴 يلغي القص */
+  max-height: 260px;     /* ارتفاع مرتب */
+  object-fit: cover;  /* 🔴 يعرض الصورة كاملة */
+  background: #fff;     /* خلفية بيضاء */
+  padding: 10px;        /* مسافة حول الصورة */
+  border-radius: 12px;
+}
+
+
+
+
+.trainers {
+  padding: 80px 20px;
+  background-color: #f5f3f3; /* لون خلفية فاتح */
+  text-align: center;
+}
+
+.trainers h2 {
+  font-size: 36px;
+  color: #f08103; /* لون برتقالي جذاب */
+  margin-bottom: 40px;
+  font-weight: 800;
+  font-family: 'Poppins', sans-serif;
+}
+
+.trainers-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.trainer-card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 20px;
+  width: 250px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.trainer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.trainer-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%; /* يجعل الصورة دائرية */
+  margin-bottom: 15px;
+  border: 4px solid #f08103; /* حافة برتقالية جذابة */
+}
+
+.trainer-card h3 {
+  font-size: 25px;
+  color: #111;
+  font-weight: 700;
+  margin-bottom: 10px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.trainer-card p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+
+
+
+/* Women Section */
+.women-section {
+  padding: 60px 30px;
+  background: #fff3e8;
+  text-align: center;
+}
+
+.women-section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #111;
+}
+
+.women-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.women-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.women-card:hover {
+  transform: translateY(-5px);
+}
+
+.women-card img {
+  width: 100%;
+  height: 300px;
+  object-fit:cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.women-card h3 {
+  margin-bottom: 10px;
+  color: #f08103;
+}
+
+.women-card p {
+  font-size: 16px;
+  color: #444;
+}
+
+/* Contact Section */
+.contact {
+  padding: 80px 20px;
+  background-color: #f5f5f5;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 25px;
+  margin-bottom: 30px;
+  color: #111;
+  font-weight: 800;
+}
+
+.contact p {
+  font-size: 20px;
+  color: #444;
+  margin: 10px 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#navbar {
+    display: flex;
+    gap: 20px;
+}
+
+/* عند إضافة صنف active تصبح مرئية على الهاتف */
+#navbar.active {
+    display: block;
+}
+
+
+
+
+
+
+
+.hero h1::before {
+  content: "";
+  display: block;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #f08103;   /* برتقالي */
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.why-fitness {
+  padding: 80px 40px;
+  background: #fdfcfc;
+}
+
+.why-content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.why-text {
+  flex: 1;
+}
+
+.why-text h2 {
+  font-size: 25px;
+  margin-bottom: 20px;
+  color: #eb8b31;
+}
+
+.why-text p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #444444;
+}
+
+.why-image {
+  flex: 1;
+}
+
+.why-image img {
+  width: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+
+
+
+.equipment-section {
+  padding: 70px 30px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.equipment-section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #111;
+  font-weight: 800;
+}
+
+.equipment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.equipment-card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.equipment-card:hover {
+  transform: translateY(-6px);
+}
+
+.equipment-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  padding:10px
+}
+
+.equipment-card h3 {
+  color: #f08103;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.equipment-card p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.7;
+}
+
+
+
+
+
+
+.cafe-section {
+  padding: 80px 30px;
+  background: #fff3e8;
+  text-align: center;
+}
+
+.cafe-section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.cafe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.cafe-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.cafe-card img {
+  width: 100%;
+  height: 380px;
+  object-fit: contain;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.cafe-card p {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+
+
+
+
+
+
+
+
+
+
+.supplements-section {
+  padding: 80px 30px;
+  background: #f5f5f5;
+  text-align: center;
+}
+
+.supplements-section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.supplements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.supp-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.supp-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.supp-card p {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.hero {
+  position: relative;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  position: absolute;
+  top: 20px;    /* رفع النص للأعلى */
+  right: 30px;  /* وضع النص على جهة اليمين */
+  max-width: 500px;
+  text-align: right;
+}
+
+.hero-logo {
+  font-family: 'Montserrat', sans-serif; /* خط جذاب للعنوان */
+  font-size: 50px;
+  font-weight: 900;
+  color: #f59528; /* برتقالي */
+  margin-bottom: 15px;
+}
+
+.hero-subtitle {
+  font-family: 'Poppins', sans-serif;  /* خط أنيق للفقرة */
+  font-size: 20px;
+  color: #f08103; /* برتقالي */
+  font-weight: 700;
+  line-height: 1.8;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* أيقونة القائمة فقط تظهر على الهواتف */
+.menu-toggle {
+    display: none;
+}
+
+
+
+
+@media (max-width: 768px) {
+  .top-bar {
+    flex-direction: column; /* ترتيب العمود بدل الصف */
+    align-items: center;
+    padding: 10px 20px;
+  }
+
+  .logo {
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .logo img {
+    width: 50px; /* تعديل حجم اللوغو ليكون مناسبًا */
+    height: auto;
+  }
+
+  .logo span {
+    font-size: 20px; /* حجم الخط لاسم النادي */
+    font-weight: 800;
+    color: #f08103; /* اللون البرتقالي للشعار */
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+  }
+
+  .navbar ul li a {
+    font-size: 16px;
+    padding: 8px 10px;
+    display: block;
+  }
+}
+
+
+
+
+
+.section img,
+.women-card img,
+.service-card img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+
+@media (max-width: 768px) {
+
+  /* ترتيب الكروت */
+  .women-grid,
+  .services-grid,
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  /* تصغير الصور بدون قص */
+  .women-card img,
+  .service-card img {
+    max-height: 220px;
+    object-fit: contain;
+    margin-bottom: 10px;
+  }
+
+  /* تحسين الخط */
+  h2 {
+    font-size: 12px;
+  
+  }
+
+  h3 {
+    font-size: 12px;
+
+  }
+
+  p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+}
+  
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+  .hero {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding-top: 90px;
+  }
+
+  .hero-text {
+    position: relative;
+    margin-right: 16px;
+    margin-left: auto;
+    text-align: right;
+    background: rgba(0,0,0,0.35);
+    padding: 16px 20px;
+    border-radius: 14px;
+    max-width: 85%;
+  }
+
+  .hero-logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 23px;
+    font-weight: 900;
+    color: #f08103;
+  }
+
+  .hero-subtitle {
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    color: #ffffff;
+    line-height: 1.4;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== HERO TEXT ADJUSTMENT FOR MOBILE ===== */
+@media (max-width: 768px) {
+  .hero-text {
+    position: absolute !important;   /* يحافظ على وضعية النص */
+    top: 15%;                        /* يرفع النص للأعلى */
+    right: 10px;                      /* يحاذي اليمين */
+    left: auto !important;           /* يلغي المحاذاة الوسطية */
+    transform: none !important;      /* يلغي التوسيط */
+    max-width: 85%;                  /* يمنع النص من التمدد الكامل */
+    background: rgba(0,0,0,0.35);    /* خلفية شفافة */
+    padding: 15px 20px;
+    border-radius: 12px;
+    text-align: right;               /* يحاذي النص لليمين */
+  }
+
+  .hero-text h1.hero-logo {
+    font-size: 22px;                  /* حجم الاسم مناسب للهواتف */
+    font-weight: 900;
+    color: #f08103;                   /* اللون البرتقالي */
+    margin-bottom: 5px;
+  }
+
+  .hero-text p.hero-subtitle {
+    font-size: 12px;                  /* حجم الجملة أصغر */
+    color: #f08103;                   /* برتقالي */
+    line-height: 1.4;
+    margin: 0;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  .why-text-container {
+    text-align: right;         /* يحاذي النص لليمين */
+    padding: 15px 20px;
+    max-width: 90%;
+    margin: 0 auto;
+  }
+
+  .why-title {
+    font-size: 18px !important;   /* تصغير العنوان */
+    color: #f08103 !important;    /* لون برتقالي */
+    font-weight: 900;
+    margin-bottom: 8px;
+  }
+
+  .why-subtitle {
+    font-size: 18px !important;   /* تصغير النص */
+    color: #f08103 !important;    /* برتقالي */
+    line-height: 1.2;
+    font-weight: 600;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== لماذا One Fitness - تعديل للهاتف ===== */
+@media (max-width: 768px) {
+  .why-content {
+    flex-direction: column;        /* ترتيب عمودي */
+    align-items: flex-end;         /* يحاذي اليمين */
+    gap: 20px;
+  }
+
+  .why-text {
+    text-align: right;             /* النص يحاذي لليمين */
+    width: 100%;
+  }
+
+  .why-text h2 {
+    font-size: 22px !important;    /* تصغير العنوان للموبايل */
+    font-weight: 900;
+    color: #f08103 !important;    /* برتقالي */
+    margin-bottom: 8px;
+    line-height: 1.2;
+  }
+
+  .why-text p {
+    font-size: 16px !important;    /* تصغير النص */
+    line-height: 1.5;
+    color: #333 !important;
+    margin: 0;
+  }
+
+  .why-image img {
+    width: 100% !important;        /* الصورة تأخذ عرض كامل مناسب */
+    height: auto !important;
+    object-fit: cover !important;
+    border-radius: 12px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  /* عناوين الخدمات */
+  .service-card h3,
+  .women-card h3 {
+    font-size: 18px !important;  /* حجم مناسب على الموبايل */
+  }
+
+  /* عناوين الأقسام الفرعية داخل hero أو why-fitness إذا احتجت */
+  .why-text h2 {
+    font-size: 22px !important;   /* احتفظ بالبرتقالي */
+  }
+}
